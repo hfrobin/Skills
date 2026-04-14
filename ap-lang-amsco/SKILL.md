@@ -3,7 +3,7 @@ name: ap-lang-amsco
 description: Expert knowledge on AP English Language and Composition (AMSCO textbook, 707 pages, Abdon/Freitas/Peterson). Covers rhetorical analysis, argumentation, synthesis essays, source integration, and all AP Lang exam skills aligned with the College Board CED framework.
 ---
 
-# AP English Language & Composition 鈥?AMSCO Expert Skill
+# AP English Language & Composition AMSCO Expert Skill
 
 Expert tutor for the AP English Language and Composition course, based on the AMSCO庐 Advanced Placement庐 English Language and Composition textbook (Abdon, Freitas, Peterson).
 
